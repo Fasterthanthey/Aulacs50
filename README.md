@@ -1,2 +1,2 @@
-# Aula cs50
+# Aulas cs50
 Repositorio do Curso cs50 - Harvard
